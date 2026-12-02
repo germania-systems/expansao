@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-11-26",
+  "atualizadoEm": "2026-12-02",
   "fonte": "Transcrições do Teams (Drive · Reuniões Expansão)",
   "objecoesLegenda": {
     "repasse-sem-valor": "Valor do repasse ainda indefinido",
@@ -445,6 +445,23 @@
       "objecoes": ["pediu-numeros", "quer-visitar-loja"],
       "proximoPasso": "Antônio enviar vídeos de lojas pelo WhatsApp corporativo. Lead montar a planilha de custos, caminhar pela Vila Leopoldina e conversar com três lojistas da rede. Segunda reunião depois de 10/12, quando ele volta de viagem a trabalho.",
       "videoUrl": "https://drive.google.com/file/d/1mZQhSttuZYabpJkq3R2ccJVgABeu_zMe/view"
+    },
+    {
+      "dealId": "6b071bf38e294d00252c14f7",
+      "lead": "Leonel Rizzi",
+      "cidade": "Itu",
+      "data": "2026-12-01",
+      "duracaoMin": 78,
+      "falaLeadPct": 38,
+      "conduzido": "Antônio (Expansão) · Paloma (SDR)",
+      "praca": "Itu · loja nova (alternativa: Sorocaba, onde um parente poderia tocar a operação)",
+      "capitalCitado": "Não citou valor; recebeu R$ 200 mil para Itu ou R$ 300 a 350 mil para Sorocaba, mais R$ 30 a 50 mil de capital de giro",
+      "interesse": "medio",
+      "perfil": "Engenheiro eletricista industrial, consultor há quase 30 anos; nunca empreendeu nem trabalhou com vendas. Procura um complemento de renda sem deixar o emprego.",
+      "resumo": "Viu o anúncio no Instagram achando que era uma franquia com pacote fechado e planilha de retorno, e se surpreendeu com o modelo de distribuidora sem taxa. Não pretende tocar a loja: a operação ficaria com alguém de confiança da família, e ele não quer que o fim de semana vire rotina. Recebeu para Itu (175 mil habitantes) a estimativa conservadora de 3 mil litros/mês com 15 a 16 chopeiras e lucro líquido de 15% a 25%; achou pouco para quem não estaria no dia a dia. Para Sorocaba, o Antônio falou em começar com pelo menos 5 mil litros/mês e potencial acima de 10 mil. Perguntou sobre escolha do ponto pensando numa futura tap house, sobre concorrência das cervejas artesanais e sobre o que entra no investimento (inclui abertura de empresa, licenças e mobília; capital de giro à parte).",
+      "objecoes": ["pediu-numeros", "decisao-familia", "operacao-pesada"],
+      "proximoPasso": "Antônio enviar vídeos das lojas e o portfólio de produtos pelo WhatsApp corporativo. Lead conversar com a família e visitar lojistas da rede (Jundiaí, Piracicaba). Depois, café presencial em Itu ou Sorocaba para ver pontos e seguir para análise financeira e entrevista com a diretoria.",
+      "videoUrl": "https://drive.google.com/file/d/1-Ot-I-LwLJoYgGxRYwYmJ0K6pzUDy25q/view"
     }
   ]
 }
