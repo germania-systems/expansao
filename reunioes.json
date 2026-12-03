@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-02",
+  "atualizadoEm": "2026-12-03",
   "fonte": "Transcrições do Teams (Drive · Reuniões Expansão)",
   "objecoesLegenda": {
     "repasse-sem-valor": "Valor do repasse ainda indefinido",
@@ -462,6 +462,23 @@
       "objecoes": ["pediu-numeros", "decisao-familia", "operacao-pesada"],
       "proximoPasso": "Antônio enviar vídeos das lojas e o portfólio de produtos pelo WhatsApp corporativo. Lead conversar com a família e visitar lojistas da rede (Jundiaí, Piracicaba). Depois, café presencial em Itu ou Sorocaba para ver pontos e seguir para análise financeira e entrevista com a diretoria.",
       "videoUrl": "https://drive.google.com/file/d/1-Ot-I-LwLJoYgGxRYwYmJ0K6pzUDy25q/view"
+    },
+    {
+      "dealId": "6b08a9c1f39c14001d279611",
+      "lead": "Sidnei",
+      "cidade": "Serra Negra",
+      "data": "2026-12-02",
+      "duracaoMin": 24,
+      "falaLeadPct": 50,
+      "conduzido": "Antônio (Expansão) · Paloma (SDR)",
+      "praca": "Serra Negra · loja nova (o próprio lead acha a cidade pequena; Antônio sugeriu Itu ou Sorocaba)",
+      "capitalCitado": "Não tem o capital hoje; levantaria vendendo o caminhão e o carro (cerca de R$ 190 mil, menos numa venda rápida), só lá por meados de 2027",
+      "interesse": "baixo",
+      "perfil": "54 anos, nascido em Serra Negra; foi garçom de choperia e há mais de 20 anos faz frete de mudanças com caminhão próprio. Nunca teve um negócio.",
+      "resumo": "Primeira videochamada da vida dele. Contou que o frete rende pouco e quer algo para os próximos anos. Para investir precisaria vender o caminhão (sua fonte de renda) e o carro, o que não alcança os R$ 200 mil e só aconteceria em 2027; o Antônio questionou se ele aguentaria uns 6 meses sem essa renda até a loja engrenar. O próprio lead disse que Serra Negra é pequena demais e que em festas por lá já compram chopp, inclusive Germania, de revendedores multimarcas. Perguntou se a Germania monta a loja ou se ele monta, e se a câmara fria é fornecida: recebeu o padrão (ponto, reforma, câmara fria, 14 a 15 chopeiras e utilitário usado, tudo por conta dele). Disse que teria disposição para se mudar para uma cidade maior, como Itu. Agradeceu por ter sido atendido mesmo sem o dinheiro em mãos e admitiu ter medo de se endividar.",
+      "objecoes": ["capital-abaixo", "praca-pequena"],
+      "proximoPasso": "Antônio enviar vídeos das lojas pelo WhatsApp corporativo. Lead pensar numa cidade maior e avisar quando tiver o capital; nova videochamada na data que ele indicar (a partir de janeiro).",
+      "videoUrl": "https://drive.google.com/file/d/1smr0nX4FKQrjGGdq9YUDGRxVC6B2wRS2/view"
     }
   ]
 }
