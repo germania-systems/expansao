@@ -479,6 +479,23 @@
       "objecoes": ["capital-abaixo", "praca-pequena"],
       "proximoPasso": "Antônio enviar vídeos das lojas pelo WhatsApp corporativo. Lead pensar numa cidade maior e avisar quando tiver o capital; nova videochamada na data que ele indicar (a partir de janeiro).",
       "videoUrl": "https://drive.google.com/file/d/1smr0nX4FKQrjGGdq9YUDGRxVC6B2wRS2/view"
+    },
+    {
+      "dealId": "6b046e15ecc4bf001deca6b2",
+      "lead": "Vanderléia Campos",
+      "cidade": "Votorantim",
+      "data": "2026-12-03",
+      "duracaoMin": 36,
+      "falaLeadPct": 47,
+      "conduzido": "Antônio (Expansão) · Paloma (SDR)",
+      "praca": "Votorantim · loja nova (ela quer Votorantim e Sorocaba juntas; contrato dá uma cidade só)",
+      "capitalCitado": "Não citou valor; recebeu R$ 200 a 250 mil. Já tem câmara fria e veículos refrigerados, mas o carro da loja precisa ter só a marca Germania",
+      "interesse": "medio",
+      "perfil": "Dona há 7 anos de uma fábrica de gelo saborizado com distribuição regional, na divisa de Votorantim com Sorocaba. Teve um bar de cervejaria concorrente há uns 10 anos. Já é cliente do Sua Casa Nosso Bar.",
+      "resumo": "Comprou uma chopeira pelo Sua Casa Nosso Bar, gostou do chopp e hoje busca o barril em Itu; amigos e clientes também aprovaram. A ideia inicial era vender Germania no galpão da fábrica ou numa chácara de eventos que está montando, e aproveitar a frota e a câmara fria que já tem. Recebeu o modelo: loja própria no padrão, carro só com a marca Germania, exclusividade e investimento de R$ 200 a 250 mil. Desanimou com o carro exclusivo (não quer deixar de divulgar a própria marca) e com a área só de Votorantim, que acha pequena; a fábrica e os clientes dela estão em Sorocaba. Citou uma loja de cervejaria concorrente recém-aberta perto, com espetinho até tarde. A maior preocupação é falta de mão de obra (não acha motorista) e dar conta dos dois negócios. Achou interessante e tem um ponto de esquina em vista.",
+      "objecoes": ["praca-pequena", "operacao-pesada"],
+      "proximoPasso": "Antônio enviar pelo WhatsApp corporativo vídeos e o padrão das lojas. Lead mandar fotos do ponto que tem em vista e analisar se dá conta das duas operações. Se seguir, visita à fábrica em Vinhedo e abertura mirada para antes do Carnaval (60 a 90 dias).",
+      "videoUrl": "https://drive.google.com/file/d/1sH06rsJRDB86byZfig9DrmdI4sYnhMa0/view"
     }
   ]
 }
