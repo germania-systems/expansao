@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-03",
+  "atualizadoEm": "2026-12-04",
   "fonte": "Transcrições do Teams (Drive · Reuniões Expansão)",
   "objecoesLegenda": {
     "repasse-sem-valor": "Valor do repasse ainda indefinido",
@@ -496,6 +496,23 @@
       "objecoes": ["praca-pequena", "operacao-pesada"],
       "proximoPasso": "Antônio enviar pelo WhatsApp corporativo vídeos e o padrão das lojas. Lead mandar fotos do ponto que tem em vista e analisar se dá conta das duas operações. Se seguir, visita à fábrica em Vinhedo e abertura mirada para antes do Carnaval (60 a 90 dias).",
       "videoUrl": "https://drive.google.com/file/d/1sH06rsJRDB86byZfig9DrmdI4sYnhMa0/view"
+    },
+    {
+      "dealId": "6ad166018cd3a500207fee86",
+      "lead": "Marcel Achour de Oliveira",
+      "cidade": "Sorocaba",
+      "data": "2026-12-03",
+      "duracaoMin": 46,
+      "falaLeadPct": 52,
+      "conduzido": "Antônio (Expansão) · Paloma (SDR)",
+      "praca": "Sorocaba · loja nova (ponto de cerca de 95 m² numa galeria perto da Raposo, ao lado do pet shop da família)",
+      "capitalCitado": "Diz que o valor não é problema, mas está descapitalizado até vender imóveis (parte agora, o restante por volta de março); queria começar com R$ 200 mil, e para Sorocaba o mínimo é R$ 300 mil",
+      "interesse": "alto",
+      "perfil": "38 anos; constrói e reforma casas para vender e tem uma empresa de serviços de construção, que fecharia para focar no chopp. A esposa tem um pet shop; a família tem experiência em cozinha profissional. Quase não bebe.",
+      "resumo": "Quer abrir no ponto ao lado do pet shop da esposa, com estacionamento grande, e juntar distribuição com uma petiscaria tranquila, sem bagunça: a esposa e a família cuidariam da cozinha e ele, da distribuição e das vendas externas. O Antônio validou que pode ter porções e happy hour, mas o foco é a distribuição, e alertou que 95 m² pode ser pouco para câmara fria e equipamentos. Recebeu investimento mínimo de R$ 300 mil para Sorocaba, lucro líquido de 15% a 25% e boleto de 7 dias; já tem uma Fiorino e mão de obra própria. Pensou em atender também cidades vizinhas e ouviu que só Sorocaba já é muito. Lamentou não ter começado dois meses atrás, quando o dinheiro estava livre.",
+      "objecoes": ["capital-abaixo", "pediu-numeros"],
+      "proximoPasso": "Antônio enviar vídeos das lojas pelo WhatsApp corporativo e depois uma proposta com valores médios do que cabe em R$ 200 mil, como o lead pediu. Lead conversar com a esposa; possível visita a uma loja de referência em Hortolândia. Retomar em janeiro.",
+      "videoUrl": "https://drive.google.com/file/d/1WPHWnz-_Racn5-R1SyGtDTanaktSKaQi/view"
     }
   ]
 }
