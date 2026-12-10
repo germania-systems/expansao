@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "2026-12-04",
+  "atualizadoEm": "2026-12-10",
   "fonte": "Transcrições do Teams (Drive · Reuniões Expansão)",
   "objecoesLegenda": {
     "repasse-sem-valor": "Valor do repasse ainda indefinido",
@@ -513,6 +513,23 @@
       "objecoes": ["capital-abaixo", "pediu-numeros"],
       "proximoPasso": "Antônio enviar vídeos das lojas pelo WhatsApp corporativo e depois uma proposta com valores médios do que cabe em R$ 200 mil, como o lead pediu. Lead conversar com a esposa; possível visita a uma loja de referência em Hortolândia. Retomar em janeiro.",
       "videoUrl": "https://drive.google.com/file/d/1WPHWnz-_Racn5-R1SyGtDTanaktSKaQi/view"
+    },
+    {
+      "dealId": "6b16ee5579af03001da7e6a5",
+      "lead": "Omar Gambardella",
+      "cidade": "Itanhaém",
+      "data": "2026-12-10",
+      "duracaoMin": 94,
+      "falaLeadPct": 36,
+      "conduzido": "Antônio (Expansão) · Paloma (SDR)",
+      "praca": "Itanhaém · loja nova (sem distribuidor na cidade, hoje atendida por duas lojas vizinhas); o Antônio sugeriu avaliar também Bertioga ou Guarujá, praças maiores",
+      "capitalCitado": "Não citou valor; recebeu estimativa de cerca de R$ 270 mil para um ponto de uns 150 m², e o Omar já fez a conta do fluxo com cerca de R$ 180 mil em chopeiras parceladas em 10 vezes",
+      "interesse": "medio",
+      "perfil": "38 anos, do mercado financeiro. Trabalhou cerca de 8 anos com espetinhos e grandes festas na Baixada Santista e vendia muito chopp Germânia. Trouxe para a reunião pessoas próximas que se mudaram para Itanhaém há quatro meses e operariam a loja, sem experiência como empreendedores, e uma familiar que é consultora de investimentos e avalia a parte financeira. Ele pensa em investir junto e se mudar para o litoral a partir do meio do ano que vem.",
+      "resumo": "O grupo quer distribuição de chopp com espetinho como complemento, e talvez música ao vivo e uma tap house mais para frente. O Omar sugeriu começar só com distribuição, numa estrutura com câmara fria, e o Antônio confirmou que o modelo permite. O Antônio apresentou os 4 pilares, a equipe enxuta, o treinamento pela universidade corporativa e o investimento: cerca de 30 chopeiras para chegar a 5 mil litros por mês, câmara fria de uns R$ 25 mil, barris consignados pela Germânia, margem líquida de 15% a 25% e ponto mínimo de 120 m². Alertou que Itanhaém tem cerca de 120 mil habitantes e um teto de faturamento, e que atender Guarujá a partir de Itanhaém é inviável pela distância. A família já fez cliente oculto numa loja vizinha. A consultora perguntou o volume da loja mais fraca da rede (cerca de 3 mil litros por mês) e se a Germânia faz o estudo de potencial da praça.",
+      "objecoes": ["praca-pequena", "decisao-familia", "pediu-numeros", "quer-visitar-loja"],
+      "proximoPasso": "Antônio criar um grupo de WhatsApp com a família e enviar vídeos de lojas inauguradas recentemente. Em janeiro, retomar a conversa e agendar uma visita a uma loja de referência em Hortolândia e à fábrica em Vinhedo. Antes disso, o grupo vai comprar um barril para provar o chopp.",
+      "videoUrl": "https://drive.google.com/file/d/1UD5s5r--C7DPNIWHZwHzvUxKuzkENzyI/view"
     }
   ]
 }
